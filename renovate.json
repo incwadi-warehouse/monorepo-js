@@ -3,5 +3,6 @@
     "config:base",
     ":disableDependencyDashboard"
   ],
+  "platformAutomerge": false,
   "minimumReleaseAge": "1 day"
 }
