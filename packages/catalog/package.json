@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@baldeweg/eslint-config": "0.17.0",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@rushstack/eslint-patch": "1.16.1",
     "@vitejs/plugin-vue": "6.1.0",
     "@vue/eslint-config-prettier": "10.2.0",
@@ -29,7 +29,7 @@
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-vue": "10.13.0",
     "msw": "3.0.8",
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "prettier": "3.10.1",
     "shared": "workspace:*",
     "start-server-and-test": "2.1.5",
