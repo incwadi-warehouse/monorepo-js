@@ -16,7 +16,7 @@
     "axios": "1.22.0",
     "dompurify": "3.5.1",
     "js-cookie": "3.0.8",
-    "marked": "18.4.0",
+    "marked": "18.4.1",
     "vue": "3.5.47",
     "vue-i18n": "11.4.26",
     "vue-router": "4.6.4"
