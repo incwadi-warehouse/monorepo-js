@@ -30,8 +30,8 @@ importers:
         specifier: 3.5.47
         version: 3.5.47(typescript@5.8.2)
       vue-i18n:
-        specifier: 11.4.29
-        version: 11.4.29(vue@3.5.47(typescript@5.8.2))
+        specifier: 11.5.0
+        version: 11.5.0(vue@3.5.47(typescript@5.8.2))
       vue-router:
         specifier: 4.6.4
         version: 4.6.4(vue@3.5.47(typescript@5.8.2))
@@ -127,8 +127,8 @@ importers:
         specifier: 3.5.47
         version: 3.5.47(typescript@5.8.2)
       vue-i18n:
-        specifier: 11.4.29
-        version: 11.4.29(vue@3.5.47(typescript@5.8.2))
+        specifier: 11.5.0
+        version: 11.5.0(vue@3.5.47(typescript@5.8.2))
       vue-router:
         specifier: 4.6.4
         version: 4.6.4(vue@3.5.47(typescript@5.8.2))
@@ -1055,20 +1055,20 @@ packages:
       '@types/node':
         optional: true
 
-  '@intlify/core-base@11.4.29':
-    resolution: {integrity: sha512-mTVDh0A8MueGyEaYClO2Edk8FD6V/K/ATpUbDcICj+d1EJMMjVhD8vPSGvGBkbT4yU006BS0brUzHqH+KZMPNA==}
+  '@intlify/core-base@11.5.0':
+    resolution: {integrity: sha512-c1Z4BVkS1Hd8rmm0TQxpzJ5gn/h4ast1OUD4Va2VRFxsZuqbmoTWu4wpDPO9lTlu0FB2HZj8S3jLiBFXJdbSfw==}
     engines: {node: '>= 22'}
 
-  '@intlify/devtools-types@11.4.29':
-    resolution: {integrity: sha512-93Uijm7EEqstbWZi6l/JY4/p2OcZRFWFYyhWSeP0xQTniNGaM7qxz6VBNQq0VI1kdh7qpivw/bjD9wmYAAwECA==}
+  '@intlify/devtools-types@11.5.0':
+    resolution: {integrity: sha512-cgT3Q3wTxdy0beSVHYRhjxuTmDpeIK4/Ze97gjrO/jnuCf4Nug6s+O3uSaRmK3H9wyiT0H/4dB7lvLT4+hH8iQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/message-compiler@11.4.29':
-    resolution: {integrity: sha512-BMTdf0GF4pqjqfyjWbJCP5SqzjYMy0XEjXgWYt6jboihuAU+RF0ZoUFWSYwsbeLBDPxVSM54w5PEVhHZGvcPVA==}
+  '@intlify/message-compiler@11.5.0':
+    resolution: {integrity: sha512-4twRorzQKNewUHJr22yi7vLtCjkZbvor1b0IWUMySXSKoBC6Ias6bpOOQi+O47xJb/r6ttkTwRLOGNXsFXUhZQ==}
     engines: {node: '>= 22'}
 
-  '@intlify/shared@11.4.29':
-    resolution: {integrity: sha512-pEwiLJe6Toh/XL3i+wShojmqFq24y8nSLcMe5pI49vr+oJXu16lnHqyOzBuJQeRwl6iTJ5j0fkluSCV5n/Vtiw==}
+  '@intlify/shared@11.5.0':
+    resolution: {integrity: sha512-06XVVVifoDrIN6lm8UEkQTOp6sxnK017MDi93co/YYaYKsbslFtecNtc22nYNbtV+t6nAgcOtQ831SB1RL7vrQ==}
     engines: {node: '>= 22'}
 
   '@isaacs/cliui@8.0.2':
@@ -1573,9 +1573,6 @@ packages:
 
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
-
-  '@types/esrecurse@4.3.1':
-    resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
 
   '@types/estree@1.0.8':
     resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
@@ -2502,10 +2499,6 @@ packages:
   eslint-scope@8.4.0:
     resolution: {integrity: sha512-sNXOfKCn74rt8RICKMvJS7XKV/Xk9kA7DyJr8mJik3S7Cwgy3qlkkmyS2uQB3jiJg6VNdZd/pDBJu0nvG2NlTg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  eslint-scope@9.1.2:
-    resolution: {integrity: sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==}
-    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   eslint-scope@9.1.3:
     resolution: {integrity: sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==}
@@ -4798,8 +4791,8 @@ packages:
     resolution: {integrity: sha512-i1NW5R58S720iQ1BEk+6ILo3hT6UA8mtYNNolSH4rt9345qvXdvA6GHy2+jHozdDAKHwlu9VvS/+vIMKs1UYQw==}
     hasBin: true
 
-  vue-i18n@11.4.29:
-    resolution: {integrity: sha512-uxTgc7/SgCEcYtFY7EY4Zi0doGB+Y9Al7OUw4fRFsRici8DH0oy7XW3cxevrGxPFd7joGTk3SGU3qJnu3+G39w==}
+  vue-i18n@11.5.0:
+    resolution: {integrity: sha512-54oie/dLwea8jX4Ojl9FyMsaW5/E9Mp4OcdXZhLemlLOdD1Min7N71HpR8reH3vklSsC5eZ3EZdLUdmK1GtVXQ==}
     engines: {node: '>= 22'}
     peerDependencies:
       vue: ^3.0.0
@@ -6007,23 +6000,23 @@ snapshots:
     optionalDependencies:
       '@types/node': 25.6.0
 
-  '@intlify/core-base@11.4.29':
+  '@intlify/core-base@11.5.0':
     dependencies:
-      '@intlify/devtools-types': 11.4.29
-      '@intlify/message-compiler': 11.4.29
-      '@intlify/shared': 11.4.29
+      '@intlify/devtools-types': 11.5.0
+      '@intlify/message-compiler': 11.5.0
+      '@intlify/shared': 11.5.0
 
-  '@intlify/devtools-types@11.4.29':
+  '@intlify/devtools-types@11.5.0':
     dependencies:
-      '@intlify/core-base': 11.4.29
-      '@intlify/shared': 11.4.29
+      '@intlify/core-base': 11.5.0
+      '@intlify/shared': 11.5.0
 
-  '@intlify/message-compiler@11.4.29':
+  '@intlify/message-compiler@11.5.0':
     dependencies:
-      '@intlify/shared': 11.4.29
+      '@intlify/shared': 11.5.0
       source-map-js: 1.3.0
 
-  '@intlify/shared@11.4.29': {}
+  '@intlify/shared@11.5.0': {}
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -6605,8 +6598,6 @@ snapshots:
   '@types/debug@4.1.13':
     dependencies:
       '@types/ms': 2.1.0
-
-  '@types/esrecurse@4.3.1': {}
 
   '@types/estree@1.0.8': {}
 
@@ -7832,13 +7823,6 @@ snapshots:
 
   eslint-scope@8.4.0:
     dependencies:
-      esrecurse: 4.3.0
-      estraverse: 5.3.0
-
-  eslint-scope@9.1.2:
-    dependencies:
-      '@types/esrecurse': 4.3.1
-      '@types/estree': 1.0.9
       esrecurse: 4.3.0
       estraverse: 5.3.0
 
@@ -10464,7 +10448,7 @@ snapshots:
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       eslint: 10.17.0(supports-color@7.2.0)
-      eslint-scope: 9.1.2
+      eslint-scope: 9.1.3
       eslint-visitor-keys: 5.0.1
       espree: 11.2.0
       esquery: 1.7.0
@@ -10476,7 +10460,7 @@ snapshots:
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       eslint: 9.31.0(supports-color@7.2.0)
-      eslint-scope: 9.1.2
+      eslint-scope: 9.1.3
       eslint-visitor-keys: 5.0.1
       espree: 11.2.0
       esquery: 1.7.0
@@ -10492,11 +10476,11 @@ snapshots:
       is-valid-glob: 1.0.0
       js-yaml: 4.1.0
 
-  vue-i18n@11.4.29(vue@3.5.47(typescript@5.8.2)):
+  vue-i18n@11.5.0(vue@3.5.47(typescript@5.8.2)):
     dependencies:
-      '@intlify/core-base': 11.4.29
-      '@intlify/devtools-types': 11.4.29
-      '@intlify/shared': 11.4.29
+      '@intlify/core-base': 11.5.0
+      '@intlify/devtools-types': 11.5.0
+      '@intlify/shared': 11.5.0
       '@vue/devtools-api': 6.6.4
       vue: 3.5.47(typescript@5.8.2)
 
