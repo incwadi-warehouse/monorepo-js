@@ -1,6 +1,6 @@
 {
   "name": "shop",
-  "version": "71.0.8",
+  "version": "71.0.9",
   "type": "module",
   "scripts": {
     "dev": "vite",
