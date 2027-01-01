@@ -16,14 +16,13 @@ onMounted(() => fetchNews())
     <h2>{{ $t('updates') }}</h2>
     <article v-for="(item, index) in news" :key="index" class="update">
       <h3>
-        <a :href="item.link">{{
-          item.title
-        }}</a>
+        <a :href="item.link">{{ item.title }}</a>
       </h3>
       <p>
         <time :datetime="item.published">{{ formatDate(item.published) }}</time>
+        {{ ' ' }}{{ item.description }}{{ ' ' }}
+        <a :href="item.link">{{ $t('more') }}</a>
       </p>
-      <p>{{ item.description }}</p>
     </article>
   </BContainer>
 </template>
