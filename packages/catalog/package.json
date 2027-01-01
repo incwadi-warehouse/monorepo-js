@@ -1,6 +1,6 @@
 {
   "name": "catalog",
-  "version": "71.0.9",
+  "version": "71.1.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
