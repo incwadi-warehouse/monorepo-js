@@ -10,6 +10,7 @@ import SearchBookResultHeading from '../components/search/SearchBookResultHeadin
 import SearchCart from '../components/search/SearchCart.vue'
 import SearchBookResult from '../components/search/SearchBookResult.vue'
 import SearchAuthorResult from '../components/search/SearchAuthorResult.vue'
+import SearchUpdates from '../components/search/SearchUpdates.vue'
 import SearchFilter from '../components/search/SearchFilter.vue'
 import SearchSearchbar from './../components/search/SearchSearchbar.vue'
 import { useSearch } from './../composables/useSearch.js'
@@ -62,6 +63,8 @@ getConf('beach').then((res) => {
   <SearchBookResult />
 
   <SearchAuthorResult />
+
+  <SearchUpdates />
 
   <BContainer size="m" v-if="showBeach">
     <svg
